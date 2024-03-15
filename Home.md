@@ -1,1 +1,1 @@
-Welcome to the The-Pit wiki!
+The full wiki is located [here](https://notchisboss1000.github.io/The-Pit/).
